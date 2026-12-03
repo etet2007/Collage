@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A single generous frame unifies three photo tiles. All detail stays inside the adaptive safe zone. -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="-7" android:scaleX="0.9" android:scaleY="0.9">
+        <path android:fillColor="#082D28" android:fillAlpha="0.45"
+            android:pathData="M39,27H71Q84,27 84,40V74Q84,87 71,87H39Q26,87 26,74V40Q26,27 39,27Z" />
+        <path android:fillColor="#FFF9ED"
+            android:pathData="M37,23H71Q82,23 82,34V72Q82,83 71,83H37Q26,83 26,72V34Q26,23 37,23Z" />
+        <path android:fillColor="#B8EFCE"
+            android:pathData="M37,29H53V77H37Q32,77 32,72V34Q32,29 37,29Z" />
+        <path android:fillColor="#67C5A0"
+            android:pathData="M32,60L41,46Q43,43 45,47L53,60V77H37Q32,77 32,72Z" />
+        <path android:fillColor="#25856D"
+            android:pathData="M32,69L42,60Q44,58 46,60L53,67V77H37Q32,77 32,72Z" />
+        <path android:fillColor="#FFDAA3"
+            android:pathData="M57,29H71Q76,29 76,34V51H57Z" />
+        <path android:fillColor="#F49361"
+            android:pathData="M62,40A5,5 0,1 0,72 40A5,5 0,1 0,62 40Z" />
+        <path android:fillColor="#E9A974"
+            android:pathData="M57,47Q63,43 69,47Q73,49 76,46V51H57Z" />
+        <path android:fillColor="#70B9B4"
+            android:pathData="M57,55H76V72Q76,77 71,77H57Z" />
+        <path android:fillColor="#348F8C"
+            android:pathData="M57,70Q62,64 68,68Q73,72 76,67V72Q76,77 71,77H57Z" />
+        <path android:fillColor="#FFF9ED"
+            android:pathData="M66.5,59Q67,63 71,63.5Q67,64 66.5,68Q66,64 62,63.5Q66,63 66.5,59Z" />
+    </group>
+</vector>
