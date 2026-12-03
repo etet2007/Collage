@@ -7,3 +7,13 @@
 - 成品直接保存到相册，可选高清或压缩版。
 
 支持 Android 10 及以上。照片全程在手机上处理，无需联网。
+
+[查看应用主页](https://etet2007.github.io/Collage/)
+
+## 界面截图
+
+<p>
+  <a href="docs/assets/pinhaokan/gallery.webp"><img src="docs/assets/pinhaokan/gallery.webp" alt="相册选图" width="220"></a>
+  <a href="docs/assets/pinhaokan/long-image.webp"><img src="docs/assets/pinhaokan/long-image.webp" alt="长图预览" width="220"></a>
+  <a href="docs/assets/pinhaokan/moments.webp"><img src="docs/assets/pinhaokan/moments.webp" alt="朋友圈组图" width="220"></a>
+</p>
